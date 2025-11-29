@@ -1,0 +1,33 @@
+* {
+    background-color: black;
+}
+h1 {
+    background-color: white;
+}
+#first {
+    background-color: green;
+}
+h2 {
+    background-color: red;
+}
+#second {
+    background-color: yellow;
+}
+ol {
+    background-color: aqua;
+}
+#one {
+    color: grey;
+}
+#two {
+    color: blue;
+}
+#three {
+    color: brown;
+}
+#four {
+    color: violet;
+}
+#five {
+    color: pink;
+}
